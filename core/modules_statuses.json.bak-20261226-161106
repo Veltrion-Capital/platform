@@ -1,0 +1,19 @@
+{
+    "CryptoTrading": false,
+    "ManualDeposit": false,
+    "AuthorizeNet": false,
+    "PayPal": false,
+    "Stripe": false,
+    "RazorPay": false,
+    "Flutterwave": false,
+    "Coingate": false,
+    "Cashmaal": false,
+    "Coinbase": false,
+    "Monnify": false,
+    "SupportTicket": true,
+    "KYC": true,
+    "P2pTransfer": true,
+    "CryptoLoan": true,
+    "Updater": true,
+    "Nft": false
+}

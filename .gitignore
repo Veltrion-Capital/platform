@@ -1,0 +1,84 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Private credentials and certificates
+auth.json
+**/auth.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Database dumps and backups
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+*.old
+*.orig
+
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Dependencies
+/node_modules/
+/vendor/
+/core/node_modules/
+/core/vendor/
+
+# Laravel runtime files
+/core/storage/logs/**
+/core/storage/framework/cache/**
+/core/storage/framework/sessions/**
+/core/storage/framework/views/**
+/core/storage/framework/testing/**
+/core/storage/app/public/**
+
+# Preserve storage placeholder
+!/core/storage/app/public/.gitignore
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log
+
+# Host-specific absolute symbolic links
+/core/public
+/storage
+/public/storage
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary Laravel files
+/core/public/hot
+
+# Sensitive deployment and backup files
+/public/dev/credhyip.sql
+/credcrypto-core-file.zip
+*.sql.zip
+*.sql.gz
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local Git metadata backup
+/.git-sha256-backup/

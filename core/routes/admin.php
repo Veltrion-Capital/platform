@@ -5,7 +5,7 @@ use App\Http\Controllers\Admin\AdminAuthController;
 use App\Http\Controllers\Admin\AdminDashboardController;
 use App\Http\Controllers\Admin\AdminDepositController;
 use App\Http\Controllers\Admin\ManualDepositMethodController;
-use App\Http\Controllers\Admin\KycController;
+use App\Http\Controllers\Admin\CustomKycController;
 use App\Http\Controllers\Admin\AdminInvestmentPlanController;
 use App\Http\Controllers\Admin\AdminInvestmentController;
 use App\Http\Controllers\Admin\SettingsController;
@@ -86,10 +86,10 @@ Route::middleware(['adminAuthCheck', 'adminLoginOtpCheck'])->group(function(){
 
     // KYC verification
     Route::prefix('kyc')->name('kyc.')->group(function(){
-        Route::get('/', [KycController::class, 'index'])->name('index');
-        Route::get('/view/{id}', [KycController::class, 'view'])->name('view');
-        Route::post('/process', [KycController::class, 'process'])->name('process');
-        Route::post('/delete/{id}', [KycController::class, 'delete'])->name('delete');
+        Route::get('/', [CustomKycController::class, 'index'])->name('index');
+        Route::get('/view/{id}', [CustomKycController::class, 'view'])->name('view');
+        Route::post('/process', [CustomKycController::class, 'process'])->name('process');
+        Route::post('/delete/{id}', [CustomKycController::class, 'delete'])->name('delete');
     });
 
 
